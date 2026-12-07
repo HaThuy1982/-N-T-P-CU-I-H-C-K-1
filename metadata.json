@@ -1,0 +1,6 @@
+{
+  "name": "Hành Trình Chinh Phục Tin Học 10",
+  "description": "Trò chơi phiêu lưu ôn tập cuối học kì I môn Tin học 10 (Kết nối tri thức) gồm 5 chặng thử thách, câu hỏi đa dạng, bản đồ hành trình, huy hiệu và kho báu tri thức.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
